@@ -1,0 +1,9 @@
+id,item,fr_ids,priority,points,owner,acceptance_criteria
+B-01,Project skeleton with CI,FR-A1,Must,3,A,"Given a fresh clone, when mvnw verify runs, then build and tests pass green"
+B-02,Register with email and role,FR-A1,Must,3,B,"Given valid registration data, when user registers, then account is created with instructor or student role"
+B-03,User login and JWT authentication,FR-A2,Must,5,C,"Given registered credentials, when user logs in, then a signed JWT session token is returned"
+B-04,Role-based route authorization,FR-A3,Must,3,D,"Given a student token, when accessing instructor quiz routes, then access is denied with 403 Forbidden"
+B-05,Create and save quiz metadata,FR-Q1,Must,5,A,"Given an authenticated instructor, when creating a quiz with title, then the quiz is saved in instructor dashboard"
+B-06,Add multiple-choice questions with choices,FR-Q2,Must,8,B,"Given an existing quiz, when an instructor adds a question with 4 choices and marks the correct answer, then question and options persist"
+B-07,Configure question timer and point value,FR-Q3,Must,3,C,"Given a quiz question, when instructor sets a time limit between 10 and 120 seconds, then the time limit is validated and stored"
+
