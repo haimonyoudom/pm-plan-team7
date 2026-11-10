@@ -39,8 +39,8 @@
 <text x="427.6" y="159" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="bold" fill="#8a4b08">G1</text>
 <polygon points="676.1,265 685.1,274 676.1,283 667.1,274" fill="#d97706" stroke="#8a4b08" stroke-width="1"/>
 <text x="676.1" y="259" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="bold" fill="#8a4b08">G2</text>
-<polygon points="1049.0,403 1058.0,412 1049.0,421 1040.0,412" fill="#d97706" stroke="#8a4b08" stroke-width="1"/>
-<text x="1049.0" y="397" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="bold" fill="#8a4b08">G3</text>
+<polygon points="924.6,341 933.6,350 924.6,359 915.6,350" fill="#d97706" stroke="#8a4b08" stroke-width="1"/>
+<text x="924.6" y="335" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="bold" fill="#8a4b08">G3</text>
 <polygon points="1111.1,441 1120.1,450 1111.1,459 1102.1,450" fill="#d97706" stroke="#8a4b08" stroke-width="1"/>
 <text x="1111.1" y="435" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="bold" fill="#8a4b08">G4</text>
 <line x1="34" y1="474" x2="54" y2="474" stroke="#d97706" stroke-width="3"/>
