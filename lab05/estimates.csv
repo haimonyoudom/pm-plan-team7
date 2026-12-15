@@ -1,0 +1,24 @@
+id,name,O,M,P,E,sigma,var,duration_days,people,effort_h
+A01,Write and sign the project charter,3,4,5,4,0.333333333,0.111111111,4,1,32
+A02,Build the WBS and schedule baseline,4,5,8,5.333333333,0.666666667,0.444444444,5,4,160
+A03,Set up repository CI and Docker Compose,2,3,5,3.166666667,0.5,0.25,3,1,24
+A04,Design schema and Flyway migrations,4,6,10,6.333333333,1,1,6,1,48
+A05,Implement register login and JWT,3,5,10,5.5,1.166666667,1.361111111,6,1,48
+A06,Build Quiz CRUD REST API,5,7,10,7.166666667,0.833333333,0.694444444,7,1,56
+A07,Build quiz editor UI pages,4,6,9,6.166666667,0.833333333,0.694444444,6,1,48
+A08,Design the session state machine,5,7,10,7.166666667,0.833333333,0.694444444,7,1,56
+A09,Implement SessionRegistry and join by code,4,5,8,5.333333333,0.666666667,0.444444444,5,1,40
+A10,Implement question open/close and timer,4,6,11,6.5,1.166666667,1.361111111,7,1,56
+A11,Implement STOMP WebSocket client library,3,5,8,5.166666667,0.833333333,0.694444444,5,1,40
+A12,Build host console live control page,5,7,10,7.166666667,0.833333333,0.694444444,7,1,56
+A13,Build student mobile play page,5,7,10,7.166666667,0.833333333,0.694444444,7,1,56
+A14,Implement scoring engine and leaderboard,4,6,9,6.166666667,0.833333333,0.694444444,6,1,48
+A15,Build session results and CSV export,3,4,6,4.166666667,0.5,0.25,4,1,32
+A16,Build results dashboard UI,4,5,8,5.333333333,0.666666667,0.444444444,5,1,40
+A17,Write end-to-end integration test suite,5,7,10,7.166666667,0.833333333,0.694444444,7,2,112
+A18,Perform security audit and bug fixing,4,6,9,6.166666667,0.833333333,0.694444444,6,2,96
+A19,Run load test for 100 concurrent students,3,5,11,5.666666667,1.333333333,1.777777778,6,1,48
+A20,Provision TLS and deploy app on VPS,3,4,7,4.333333333,0.666666667,0.444444444,4,1,32
+A21,Write operator runbook and user guide,3,4,6,4.166666667,0.5,0.25,4,1,32
+A22,Run the pilot with 50 students,2,3,5,3.166666667,0.5,0.25,3,4,96
+TOTAL,,,,,,,,,,1256
