@@ -1,0 +1,5 @@
+id,name,criterion,week,predecessors
+M1,Plan approved,sponsor signs charter and baseline v1.0,2,A02
+M2,MVP session runs end to end,host opens a question and a phone answers before the server timer closes it,10,"A10,A11,A12,A13"
+M3,Ready for pilot,load test with 100 simulated students passes and the app runs on gicitc.com,13,"A19,A20"
+M4,Pilot done,50 students played one full session and results exported to CSV,14,A22

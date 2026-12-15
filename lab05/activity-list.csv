@@ -1,0 +1,23 @@
+id,name,work_package,predecessors,relationship,lag_days,owner,note
+A01,Write and sign the project charter,1.1.1,,,0,PM,signed by the sponsor
+A02,Build the WBS and schedule baseline,1.1.2,A01,FS,0,PM,plan v1.0 approved (M1)
+A03,Set up repository CI and Docker Compose,1.2.1,A02,FS,0,S2,CI pipeline green on main
+A04,Design schema and Flyway migrations,1.2.2,A03,FS,0,S1,V1 migration applies cleanly on Postgres
+A05,Implement register login and JWT,1.2.3,A04,FS,0,S1,POST /auth/login returns signed JWT
+A06,Build Quiz CRUD REST API,1.3.1,A04,FS,0,S2,OpenAPI spec and CRUD endpoints pass integration tests
+A07,Build quiz editor UI pages,1.3.2,A06,SS,3,S4,"SS+3: frontend starts once JSON contract is agreed; quiz CRUD works in browser"
+A08,Design the session state machine,1.4.1,A04,FS,0,S1,state transition diagram and invariants reviewed
+A09,Implement SessionRegistry and join by code,1.4.1,A08,FS,0,S1,players join active session with 6-char code
+A10,Implement question open/close and timer,1.4.1,A09,FS,0,S1,server-authoritative timer opens and closes questions
+A11,Implement STOMP WebSocket client library,1.4.2,A10,SS,5,S3,"SS+5: client starts once STOMP topic contract is frozen; auto-reconnect tested"
+A12,Build host console live control page,1.4.3,"A10,A11",FS,0,S3,host launches session and advances questions live
+A13,Build student mobile play page,1.4.4,"A10,A11",FS,0,S4,phone joins by code and submits answer before timer closes
+A14,Implement scoring engine and leaderboard,1.5.1,A10,FS,0,S2,points awarded by correctness and speed; top-5 leaderboard updates
+A15,Build session results and CSV export,1.5.2,A14,FS,0,S2,host downloads per-question CSV report
+A16,Build results dashboard UI,1.5.2,"A12,A15",FS,-2,S4,"FS-2 lead: dashboard layout starts 2 days before CSV export finishes"
+A17,Write end-to-end integration test suite,1.6.1,"A05,A07,A13,A16",FS,0,S3,Playwright and JUnit E2E suite passes in CI
+A18,Perform security audit and bug fixing,1.6.1,A17,FS,0,S1,OWASP checklist and JWT/WebSocket auth checks pass
+A19,Run load test for 100 concurrent students,1.6.1,A17,FS,0,S2,k6 100-user WebSocket test passes with p95 < 250ms
+A20,Provision TLS and deploy app on VPS,1.6.2,"A18,A19",FS,0,S2,"external dependency: VPS provisioned by IT dept; HTTPS live on gicitc.com"
+A21,Write operator runbook and user guide,1.6.2,A20,FF,0,PM,"FF: user guide and runbook finish together with VPS deployment"
+A22,Run the pilot with 50 students,1.6.3,"A20,A21",FS,5,PM,"FS+5: 5-day schedule reserve before live pilot; 50 students complete quiz and export CSV"
