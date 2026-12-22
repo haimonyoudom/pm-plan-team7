@@ -20,6 +20,9 @@ The schedule combines a CPM network (22 activities, levelled into baseline v1.0,
 | lab05/variance-report.md | Status at 20 Nov 2026: variance per activity, critical-path and pilot forecast, reserve, probability, proposal. |
 | lab05/schedule-management-plan.md | Method, tools, calendar, estimating, reserve policy, thresholds, reporting and baseline change rule. |
 | lab05/README.md | This file: lab record, inputs reused and change log. |
+| lab05/challenge/compression.csv | Challenge: crash slopes (`slope_h_per_day`), max savings formulas, and fast-track options for critical-path activities. |
+| lab05/challenge/monte-carlo.csv | Challenge: 10-run triangular Monte-Carlo simulation of the compressed schedule with Excel/Calc formulas and day-60 count. |
+| lab05/challenge/memo.md | Challenge: one-page sponsor memo with step-by-step compression to day 60, PERT vs. Monte-Carlo comparison, 3 options, and recommendation. |
 
 ## Inputs reused
 
@@ -38,3 +41,4 @@ The schedule combines a CPM network (22 activities, levelled into baseline v1.0,
 |---|---|---|
 | 2026-12-15 | 0.1 | Activity list, milestones, three-point estimates, network and CPM table, ProjectLibre/Mermaid schedule and levelling |
 | 2026-12-16 | 1.0 | Schedule baseline v1.0 added; MVP milestone moved to week 10; reserve of 5 days before the pilot |
+| 2026-12-22 | 1.1 | Lab-05 Challenge added: schedule compression to day 60 (`compression.csv`), 10-run Monte-Carlo simulation (`monte-carlo.csv`), and sponsor decision memo (`memo.md`). |

@@ -1,0 +1,17 @@
+id,normal_d,crash_d,normal_h,crash_h,slope_h_per_day,max_saving_d,fast_track
+A01,4,4,32,32,-,=B2-C2,
+A02,5,3,160,190,=(E3-D3)/(B3-C3),=B3-C3,
+A03,3,3,24,24,-,=B4-C4,
+A04,6,4,48,78,=(E5-D5)/(B5-C5),=B5-C5,
+A08,7,5,56,86,=(E6-D6)/(B6-C6),=B6-C6,Crashed 7->5 d (30 h) in Step 7
+A09,5,1,40,88,=(E7-D7)/(B7-C7),=B7-C7,Crashed 5->1 d (48 h) in Step 6; high parallel-dev onboarding risk
+A10,7,3,56,104,=(E8-D8)/(B8-C8),=B8-C8,"A10-A11 SS+5 -> SS+3: frees 2 d on A11-A13 path, STOMP contract rework risk"
+A11,5,3,40,60,=(E9-D9)/(B9-C9),=B9-C9,
+A12,7,5,56,76,=(E10-D10)/(B10-C10),=B10-C10,"A12-A16 FS+0 -> FS-3: saves 2 d before A14-A15 binds, UI contract rework risk"
+A16,5,3,40,60,=(E11-D11)/(B11-C11),=B11-C11,A16-A17 FS+0 -> FS-2: saves 2 d; crashed 5->3 d (20 h) in Step 5; E2E rework risk
+A17,7,4,112,172,=(E12-D12)/(B12-C12),=B12-C12,
+A18,6,3,96,156,=(E13-D13)/(B13-C13),=B13-C13,Must crash together with A19 to save project days
+A19,6,3,48,108,=(E14-D14)/(B14-C14),=B14-C14,Must crash together with A18 to save project days
+A20,4,4,32,32,-,=B15-C15,"A20-A22 FS+5 -> FS+0: removes 5 d reserve (0 h, leaves no buffer before pilot)"
+A21,4,4,32,32,-,=B16-C16,A21-A22 FS+5 -> FS+0: removes 5 d reserve together with A20
+A22,3,3,96,96,-,=B17-C17,Cannot crash live pilot
