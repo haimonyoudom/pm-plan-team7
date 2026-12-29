@@ -1,0 +1,8 @@
+Resource,Kind,Rate,Unit,Basis,Source
+Student developer,Labour,5,USD per hour,notional internal rate,course convention 2026-09
+Lecturer (PM),Labour,20,USD per hour,2 h/week × 14 weeks,course convention 2026-09
+Linode Shared 4 GB VPS,Cash,25,USD per month,4 monthly bills,linode.com pricing 2026-09-26 (course-provided reference)
+Domain gicitc.com,Cash,15,USD per year,one annual renewal,registrar invoice 2025-10 (course-provided reference)
+Paid tools (icon set + load test credit),Cash,45,USD one-off,sponsor approved,quote 2026-09-20 (course-provided reference)
+TLS certificate (Let's Encrypt),Cash,0,USD per year,free certificate,Let's Encrypt; course instruction 2026-12-29
+Backups,Cash,0,USD,declined; no purchase,project decision; course instruction 2026-12-29

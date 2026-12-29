@@ -1,0 +1,31 @@
+ID,WBS,Activity,Resource,Hours,Rate,Labour,NonLabour,Total,Weeks
+A01,1,Write and sign the project charter,Student,32.0,5,160.0,0,160.0,1
+A02,1,Build the WBS and schedule baseline,Student,160.0,5,800.0,0,800.0,1-2
+A03,2,Set up repository CI and Docker Compose,Student,24.0,5,120.0,0,120.0,2-3
+A04,2,Design schema and Flyway migrations,Student,48.0,5,240.0,0,240.0,3-4
+A05,3,Implement register login and JWT,Student,48.0,5,240.0,0,240.0,4-6
+A06,4,Build Quiz CRUD REST API,Student,56.0,5,280.0,0,280.0,4-6
+A07,4,Build quiz editor UI pages,Student,48.0,5,240.0,0,240.0,5-6
+A08,5,Design the session state machine,Student,56.0,5,280.0,0,280.0,4-5
+A09,5,Implement SessionRegistry and join by code,Student,40.0,5,200.0,0,200.0,6
+A10,5,Implement question open/close and timer,Student,56.0,5,280.0,0,280.0,6-8
+A11,5,Implement STOMP WebSocket client library,Student,40.0,5,200.0,0,200.0,7-8
+A12,5,Build host console live control page,Student,56.0,5,280.0,0,280.0,8-10
+A13,5,Build student mobile play page,Student,56.0,5,280.0,0,280.0,8-9
+A14,6,Implement scoring engine and leaderboard,Student,48.0,5,240.0,0,240.0,8
+A15,7,Build session results and CSV export,Student,32.0,5,160.0,0,160.0,9-10
+A16,7,Build results dashboard UI,Student,40.0,5,200.0,0,200.0,10
+A17,9,Write end-to-end integration test suite,Student,112.0,5,560.0,0,560.0,10-11
+A18,9,Perform security audit and bug fixing,Student,96.0,5,480.0,0,480.0,11-12
+A19,9,Run load test for 100 concurrent students,Student,48.0,5,240.0,0,240.0,11-12
+A20,8,Provision TLS and deploy app on VPS,Student,32.0,5,160.0,0,160.0,12
+A21,10,Write operator runbook and user guide,Student,32.0,5,160.0,0,160.0,12
+A22,10,Run the pilot with 50 students,Student,96.0,5,480.0,0,480.0,14
+P01,1,Weekly lecturer supervision and status meeting,Lecturer,28,20,560,0,560,1-14
+P02,1,Weekly student stand-ups (0.5 h × 4 students × 14 weeks),Student,28,5,140,0,140,1-14
+N01,11,Linode Shared 4 GB VPS (4 monthly bills),Cash,0,0,0,100,100,1-14
+N02,11,Domain gicitc.com,Cash,0,0,0,15,15,1
+N03,11,Paid tools (icon set and load-test credit),Cash,0,0,0,45,45,3
+N04,11,TLS certificate (Let's Encrypt),Cash,0,0,0,0,0,1
+N05,11,Backups (declined),Cash,0,0,0,0,0,1-14
+TOTAL,,,,1312.0,,6980.0,160.0,7140.0,
