@@ -1,0 +1,32 @@
+ID,Activity,Total,W1,W2,W3,W4,W5,W6,W7,W8,W9,W10,W11,W12,W13,W14,Check
+A01,Write and sign the project charter,160,160,0,0,0,0,0,0,0,0,0,0,0,0,0,=SUM(D2:Q2)-C2
+A02,Build the WBS and schedule baseline,800,400,400,0,0,0,0,0,0,0,0,0,0,0,0,=SUM(D3:Q3)-C3
+A03,Set up repository CI and Docker Compose,120,0,60,60,0,0,0,0,0,0,0,0,0,0,0,=SUM(D4:Q4)-C4
+A04,Design schema and Flyway migrations,240,0,0,120,120,0,0,0,0,0,0,0,0,0,0,=SUM(D5:Q5)-C5
+A05,Implement register login and JWT,240,0,0,0,80,80,80,0,0,0,0,0,0,0,0,=SUM(D6:Q6)-C6
+A06,Build Quiz CRUD REST API,280,0,0,0,93.33,93.33,93.34,0,0,0,0,0,0,0,0,=SUM(D7:Q7)-C7
+A07,Build quiz editor UI pages,240,0,0,0,0,120,120,0,0,0,0,0,0,0,0,=SUM(D8:Q8)-C8
+A08,Design the session state machine,280,0,0,0,140,140,0,0,0,0,0,0,0,0,0,=SUM(D9:Q9)-C9
+A09,Implement SessionRegistry and join by code,200,0,0,0,0,0,200,0,0,0,0,0,0,0,0,=SUM(D10:Q10)-C10
+A10,Implement question open/close and timer,280,0,0,0,0,0,93.33,93.33,93.34,0,0,0,0,0,0,=SUM(D11:Q11)-C11
+A11,Implement STOMP WebSocket client library,200,0,0,0,0,0,0,100,100,0,0,0,0,0,0,=SUM(D12:Q12)-C12
+A12,Build host console live control page,280,0,0,0,0,0,0,0,93.33,93.33,93.34,0,0,0,0,=SUM(D13:Q13)-C13
+A13,Build student mobile play page,280,0,0,0,0,0,0,0,140,140,0,0,0,0,0,=SUM(D14:Q14)-C14
+A14,Implement scoring engine and leaderboard,240,0,0,0,0,0,0,0,240,0,0,0,0,0,0,=SUM(D15:Q15)-C15
+A15,Build session results and CSV export,160,0,0,0,0,0,0,0,0,80,80,0,0,0,0,=SUM(D16:Q16)-C16
+A16,Build results dashboard UI,200,0,0,0,0,0,0,0,0,0,200,0,0,0,0,=SUM(D17:Q17)-C17
+A17,Write end-to-end integration test suite,560,0,0,0,0,0,0,0,0,0,280,280,0,0,0,=SUM(D18:Q18)-C18
+A18,Perform security audit and bug fixing,480,0,0,0,0,0,0,0,0,0,0,240,240,0,0,=SUM(D19:Q19)-C19
+A19,Run load test for 100 concurrent students,240,0,0,0,0,0,0,0,0,0,0,120,120,0,0,=SUM(D20:Q20)-C20
+A20,Provision TLS and deploy app on VPS,160,0,0,0,0,0,0,0,0,0,0,0,160,0,0,=SUM(D21:Q21)-C21
+A21,Write operator runbook and user guide,160,0,0,0,0,0,0,0,0,0,0,0,160,0,0,=SUM(D22:Q22)-C22
+A22,Run the pilot with 50 students,480,0,0,0,0,0,0,0,0,0,0,0,0,0,480,=SUM(D23:Q23)-C23
+P01,Weekly lecturer supervision and status meeting,560,40,40,40,40,40,40,40,40,40,40,40,40,40,40,=SUM(D24:Q24)-C24
+P02,Weekly student stand-ups (0.5 h × 4 students × 14 weeks),140,10,10,10,10,10,10,10,10,10,10,10,10,10,10,=SUM(D25:Q25)-C25
+N01,Linode Shared 4 GB VPS (4 monthly bills),100,25,0,0,0,25,0,0,0,25,0,0,0,25,0,=SUM(D26:Q26)-C26
+N02,Domain gicitc.com,15,15,0,0,0,0,0,0,0,0,0,0,0,0,0,=SUM(D27:Q27)-C27
+N03,Paid tools (icon set and load-test credit),45,0,0,45,0,0,0,0,0,0,0,0,0,0,0,=SUM(D28:Q28)-C28
+N04,TLS certificate (Let's Encrypt),0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,=SUM(D29:Q29)-C29
+N05,Backups (declined),0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,=SUM(D30:Q30)-C30
+Weekly PV,,=SUM(C2:C30),=SUM(D2:D30),=SUM(E2:E30),=SUM(F2:F30),=SUM(G2:G30),=SUM(H2:H30),=SUM(I2:I30),=SUM(J2:J30),=SUM(K2:K30),=SUM(L2:L30),=SUM(M2:M30),=SUM(N2:N30),=SUM(O2:O30),=SUM(P2:P30),=SUM(Q2:Q30),=SUM(D31:Q31)-C31
+Cumulative PV,,,=D31,=D32+E31,=E32+F31,=F32+G31,=G32+H31,=H32+I31,=I32+J31,=J32+K31,=K32+L31,=L32+M31,=M32+N31,=N32+O31,=O32+P31,=P32+Q31,
