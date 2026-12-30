@@ -43,3 +43,48 @@
 - Indirect lab-room, Wi-Fi, electricity and GitHub organisation costs are excluded because the institute/team already provides them and no incremental project charge is supplied. Their $0 entries are assumptions, not proof that the services have no economic cost.
 - The Lab-05 repository contains 22 activities, not the handout's approximate 30. The project-specific Lab-05 estimates are used rather than inventing missing activities. The Lab-05 `effort_h` total (1,256) is used instead of the generic reference total of 576 student hours because the two datasets do not match.
 - No contingency or management reserve is included in Task 2; reserve treatment belongs to Task 3.
+
+## 3. Estimating approach
+
+- **Bottom-up estimating (primary method):** Every Lab-05 activity (`A01–A22`) is priced individually from its PERT `effort_h` (`lab05/estimates.csv`) multiplied by the dated labour rates in [`rates.csv`](rates.csv) (student \$5/h, lecturer \$20/h), plus separate lines for lecturer supervision (2 h/week × 14 weeks), weekly stand-ups (0.5 h × 4 students × 14 weeks), and dated cash costs (VPS, domain, paid tools).
+- **Three-point / PERT inputs:** Activity effort derives from team three-point estimates `(O + 4M + P) / 6` in Lab-05 (`estimate.csv` preserves the exact Lab-05 `effort_h` total of **1,256 h**).
+- **Parametric cross-check:** Total effort is sanity-checked against the 120-story-point MVP backlog (`lab03/sprint-1-backlog.csv` / `estimate-summary.md`).
+- **Accuracy classes:**
+  - ROM: **−50% / +100%** (initial concept / Lab-01 charter).
+  - Budgetary: **−15% / +30%** (after scope and WBS are agreed).
+  - Definitive: **−5% / +10%** (this Lab-06 bottom-up estimate, using activity-level effort and dated vendor prices).
+
+## 4. Baseline and reserves
+
+| Line item | Amount (USD) | Owner | Release mechanism |
+|---|---:|---|---|
+| Task 2 bottom-up estimate (**BAC**) | **7,140** | Project Manager (PM) | Authorised by approved WBS and Lab-05 baseline |
+| Contingency reserve (EMV of R1–R5) | **250** | Project Manager (PM) | Released through the change log when an identified risk (R1–R5) occurs |
+| **Cost baseline** | **7,390** | Project Manager (PM) | Performance measurement baseline for EVM |
+| Management reserve (`10%` of cost baseline, rounded) | **739** | Project Sponsor | Formal change request approved by the sponsor for unforeseen work |
+| **Total project budget** | **8,129** | Project Sponsor | Funded across three milestone tranches |
+
+**Milestone funding tranches:**
+- **Tranche 1 (Week 0, kick-off):** **\$1,500** (18.5%)
+- **Tranche 2 (End of Week 2, M1 Plan approved):** **\$4,000** (49.2%; cumulative **\$5,500**)
+- **Tranche 3 (End of Week 10, M2 MVP demo):** **\$2,629** (32.3%; cumulative **\$8,129**)
+
+## 5. Measurement and reporting
+
+- **Earned Value (EV) rules by WBS element:**
+  - Fixed-effort / short packages (e.g., WBS 1 PM, WBS 2 Setup & CI, WBS 11 Non-labour): **0/100** or **apportioned / time-phased** as billed (VPS, domain, tools).
+  - Build packages spanning multiple weeks (WBS 3 Accounts, WBS 4 Quiz authoring, WBS 5 Live session core): **50/50 rule** (50% earned at start, 50% earned upon passing acceptance tests).
+  - Test-suite-driven packages (WBS 6 Scoring & leaderboard, WBS 7 Analytics & export, WBS 8–10 Hardening/Deploy/Pilot): **weighted milestones** (credit earned only when documented test suites / deliverables pass).
+  - EV is **never** computed from hours spent (`AC`).
+- **Reporting cadence:** Weekly EVM status update every **Friday** (cumulative `PV`, `EV`, `AC`, `SV`, `CV`, `SPI`, `CPI`, `EAC`, `ETC`, `TCPI`) with formal written status reports at **Week 4** and **Week 8** (plus exception reports if thresholds breach).
+- **Control thresholds:**
+  - **Green:** `SPI` and `CPI ≥ 0.95`
+  - **Amber:** `0.85 ≤ SPI or CPI < 0.95` (PM reviews root cause with the team within 1 week)
+  - **Red:** `SPI or CPI < 0.85`, or `TCPI > CPI + 0.10`, or `EAC > Cost baseline (\$7,390)` (escalate immediately to the CCB / Sponsor)
+- **Recipients:** Project team (S1–S4), Lecturer (PM), and Head of the IT Department (Sponsor).
+
+## 6. Change control
+
+- **PM authority:** The Project Manager may approve drawdowns up to **\$100** per event from the **contingency reserve** for identified risks (`R1–R5`), recording each drawdown in the change log.
+- **CCB authority (Sponsor + PM):** Any single change above **\$100**, any **management reserve** request, or any change that modifies the **cost baseline (\$7,390)**, **MVP scope**, or **Week-14 pilot date** must be submitted as a formal Change Request (e.g., `CR-09.md`) to the Change Control Board (Head of IT Department + Lecturer PM).
+- **Required documentation:** Every change request must state (1) current vs. proposed baseline, (2) quantified cost, schedule, and scope impacts with estimate basis, (3) funding source, (4) decision needed date, and (5) a matching entry in the change log upon approval or rejection.
